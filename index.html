@@ -1,0 +1,1323 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WordPro Office Suite (Web) — Unduhan Resmi, Harga & Lisensi Offline</title>
+  <meta name="description" content="Halaman resmi WordPro Office Suite edisi Web (com.wordpro.office.web). Aplikasi office Android sekali bayar seumur hidup, 100% offline, bebas iklan, dengan verifikasi SHA-256 terbuka.">
+  <link rel="icon" type="image/jpeg" href="assets/logo-wordpro.jpg">
+  <link rel="apple-touch-icon" href="assets/logo-wordpro.jpg">
+  <style>
+    :root {
+      --green-dark: #0e4731;
+      --green-mid: #165e42;
+      --green-soft: #eaf3ee;
+      --gold-bg: #efe0ad;
+      --gold-text: #4c3b07;
+      --gold-btn: #f0d784;
+      --gold-btn-hover: #e6c661;
+      --bg: #f5f8f6;
+      --card: #ffffff;
+      --text: #16231d;
+      --muted: #4b5d54;
+      --border: #d7e2dc;
+      --code-bg: #f1f5f3;
+      --wa-green: #128c7e;
+      --wa-green-hover: #0d6f63;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a { color: var(--green-mid); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    img { max-width: 100%; display: block; }
+
+    .container {
+      width: 100%;
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header.topbar {
+      background: var(--green-dark);
+      color: #ffffff;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+
+    .brand:hover { text-decoration: none; }
+
+    .brand-logo {
+      width: 38px;
+      height: 38px;
+      border-radius: 9px;
+      object-fit: cover;
+      border: 1px solid rgba(240, 215, 132, 0.48);
+      background: var(--green-dark);
+      flex-shrink: 0;
+    }
+
+    nav.menu {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 0.9rem;
+    }
+
+    nav.menu a {
+      color: rgba(255, 255, 255, 0.9);
+      font-weight: 500;
+    }
+
+    nav.menu a:hover {
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--green-dark) 0%, var(--green-mid) 100%);
+      color: #ffffff;
+      padding: 46px 0 52px;
+    }
+
+    .badge-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .badge-gold {
+      background: var(--gold-bg);
+      color: var(--gold-text);
+    }
+
+    .badge-outline {
+      background: rgba(255, 255, 255, 0.14);
+      color: #f3f9f6;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      font-weight: 600;
+    }
+
+    .hero h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.85rem, 4vw, 2.5rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .hero p {
+      margin: 0 0 24px;
+      max-width: 710px;
+      color: rgba(255, 255, 255, 0.91);
+      font-size: 1.03rem;
+    }
+
+    .cta-row {
+      display: flex;
+      gap: 11px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background 0.15s ease, transform 0.1s ease;
+      text-align: center;
+    }
+
+    .btn:hover { text-decoration: none; }
+    .btn:active { transform: translateY(1px); }
+
+    .btn-gold {
+      background: var(--gold-btn);
+      color: #1d261a;
+    }
+
+    .btn-gold:hover { background: var(--gold-btn-hover); }
+
+    .btn-primary {
+      background: var(--green-dark);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover { background: var(--green-mid); }
+
+    .btn-wa {
+      background: var(--wa-green);
+      color: #ffffff;
+    }
+
+    .btn-wa:hover { background: var(--wa-green-hover); }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      border-color: rgba(255, 255, 255, 0.32);
+      font-weight: 600;
+    }
+
+    .btn-ghost:hover { background: rgba(255, 255, 255, 0.2); }
+
+    .btn-disabled {
+      background: rgba(255, 255, 255, 0.08);
+      color: rgba(255, 255, 255, 0.8);
+      border: 1px dashed rgba(255, 255, 255, 0.38);
+      font-weight: 600;
+      cursor: default;
+    }
+
+    .btn-disabled:hover { text-decoration: none; }
+
+    .btn-block { width: 100%; }
+
+    .hero-meta {
+      margin-top: 18px;
+      font-size: 0.87rem;
+      color: rgba(255, 255, 255, 0.84);
+    }
+
+    main { padding: 34px 0 48px; }
+    section { margin-bottom: 26px; scroll-margin-top: 20px; }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 2px 8px rgba(14, 71, 49, 0.04);
+    }
+
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 1.32rem;
+      color: var(--green-dark);
+    }
+
+    .card p.lead {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    /* Keunggulan */
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+
+    .feature-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 16px;
+    }
+
+    .feature-item.feature-highlight {
+      background: #fdf9ec;
+      border-color: #e4d08c;
+    }
+
+    .feature-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: var(--green-soft);
+      color: var(--green-dark);
+      margin-bottom: 8px;
+    }
+
+    .feature-highlight .feature-tag {
+      background: var(--gold-bg);
+      color: var(--gold-text);
+    }
+
+    .feature-item h3 {
+      margin: 0 0 6px;
+      font-size: 1.02rem;
+      color: var(--green-dark);
+    }
+
+    .feature-item p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    /* Galeri Tablet */
+    .banner-wrap {
+      margin-bottom: 18px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--green-dark);
+    }
+
+    .banner-wrap img {
+      width: 100%;
+      height: auto;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+      gap: 14px;
+    }
+
+    .shot-card {
+      margin: 0;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .shot-trigger {
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: none;
+      background: #0f251c;
+      cursor: zoom-in;
+      overflow: hidden;
+    }
+
+    .shot-trigger img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      object-position: top center;
+      transition: transform 0.2s ease;
+    }
+
+    .shot-trigger:hover img { transform: scale(1.03); }
+
+    .shot-caption {
+      padding: 12px 14px;
+      font-size: 0.9rem;
+    }
+
+    .shot-caption strong {
+      display: block;
+      color: var(--green-dark);
+      margin-bottom: 3px;
+      font-size: 0.95rem;
+    }
+
+    .shot-caption span {
+      color: var(--muted);
+      font-size: 0.87rem;
+    }
+
+    /* Harga & Pembayaran */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .price-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .price-card.price-featured {
+      background: #fdf9ec;
+      border: 2px solid #d5b44e;
+    }
+
+    .price-badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--green-soft);
+      color: var(--green-dark);
+      margin-bottom: 10px;
+    }
+
+    .price-featured .price-badge {
+      background: var(--gold-bg);
+      color: var(--gold-text);
+    }
+
+    .price-card h3 {
+      margin: 0 0 6px;
+      font-size: 1.15rem;
+      color: var(--green-dark);
+    }
+
+    .price-old {
+      font-size: 0.9rem;
+      color: var(--muted);
+      text-decoration: line-through;
+      margin-right: 6px;
+    }
+
+    .price-save {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #0e5a3b;
+      background: #d9f1e4;
+      padding: 2px 8px;
+      border-radius: 999px;
+      vertical-align: middle;
+    }
+
+    .price-amount {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--green-dark);
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      margin: 6px 0 4px;
+    }
+
+    .price-unit {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .price-list {
+      margin: 0 0 18px;
+      padding-left: 18px;
+      font-size: 0.92rem;
+      color: var(--text);
+    }
+
+    .price-list li { margin-bottom: 6px; }
+
+    .bank-box {
+      background: var(--green-soft);
+      border: 1px solid #bfd7c9;
+      border-radius: 11px;
+      padding: 16px 18px;
+      margin-bottom: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .bank-label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--green-mid);
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .bank-number {
+      font-family: var(--mono);
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--green-dark);
+      letter-spacing: 0.04em;
+    }
+
+    .bank-holder {
+      font-size: 0.93rem;
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    /* Spesifikasi & Hash */
+    .spec-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+
+    .spec-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+
+    .spec-label {
+      font-size: 0.78rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .spec-val {
+      font-weight: 700;
+      font-size: 0.95rem;
+      word-break: break-word;
+    }
+
+    .hash-block {
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      margin-bottom: 14px;
+    }
+
+    .hash-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+
+    .hash-title {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--green-dark);
+    }
+
+    .copy-btn {
+      background: var(--green-dark);
+      color: #ffffff;
+      border: none;
+      border-radius: 7px;
+      padding: 6px 12px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .copy-btn:hover { background: var(--green-mid); }
+
+    pre.code {
+      margin: 0;
+      font-family: var(--mono);
+      font-size: 0.84rem;
+      line-height: 1.5;
+      color: #12241b;
+    }
+
+    pre.code-hash {
+      white-space: pre-wrap;
+      word-break: break-all;
+    }
+
+    pre.code-cmd {
+      white-space: pre;
+      overflow-x: auto;
+      padding-bottom: 4px;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+
+    .subcard {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+    }
+
+    .subcard h3 {
+      margin: 0 0 8px;
+      font-size: 1.02rem;
+      color: var(--green-dark);
+    }
+
+    .subcard p {
+      margin: 0;
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+
+    .contact-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      justify-content: space-between;
+    }
+
+    .contact-val {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--green-dark);
+      word-break: break-word;
+    }
+
+    .contact-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    ol.steps {
+      margin: 12px 0 0;
+      padding-left: 20px;
+    }
+
+    ol.steps li {
+      margin-bottom: 8px;
+      font-size: 0.96rem;
+    }
+
+    .notice {
+      margin-top: 16px;
+      padding: 12px 14px;
+      background: var(--green-soft);
+      border-left: 4px solid var(--green-mid);
+      border-radius: 8px;
+      font-size: 0.92rem;
+      color: #1c3a2d;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(9, 25, 19, 0.9);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 9999;
+    }
+
+    .lightbox.is-open { display: flex; }
+
+    .lightbox-inner {
+      position: relative;
+      max-width: 1040px;
+      width: 100%;
+      background: #102a20;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 14px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(0, 0, 0, 0.72);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 999px;
+      width: 34px;
+      height: 34px;
+      font-size: 1.2rem;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .lightbox-close:hover { background: #0e4731; }
+
+    .lightbox-inner img {
+      width: 100%;
+      max-height: 78vh;
+      object-fit: contain;
+      border-radius: 8px;
+      background: #0a1b14;
+    }
+
+    .lightbox-caption {
+      margin-top: 10px;
+      color: #eef5f1;
+      font-size: 0.92rem;
+      text-align: center;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 22px 0 34px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 640px) {
+      .hero { padding: 36px 0 42px; }
+      .card { padding: 18px; }
+      nav.menu { gap: 12px; font-size: 0.86rem; }
+      .bank-number { font-size: 1.15rem; }
+    }
+      /* WORDPRO-ELEVATION-START */
+    :root {
+      --bg: #d9e3dd;
+      --surface-inner: #f6faf7;
+      --card: #ffffff;
+      --text: #122019;
+      --muted: #3e5248;
+      --border: #b8cac0;
+      --border-strong: #9ab3a5;
+      --code-bg: #eaf2ed;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(180deg, #cfdcd5 0%, #dce5df 45%, #d1ddd6 100%);
+      color: var(--text);
+    }
+
+    header.topbar {
+      box-shadow: 0 4px 14px rgba(7, 36, 25, 0.22);
+    }
+
+    .brand-logo {
+      background: #0e4731;
+      border: 1.5px solid rgba(240, 215, 132, 0.65);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.28);
+    }
+
+    .hero {
+      box-shadow: 0 8px 22px rgba(7, 36, 25, 0.20);
+    }
+
+    .btn-gold,
+    .btn-primary,
+    .btn-wa,
+    .copy-btn {
+      box-shadow: 0 3px 8px rgba(10, 46, 32, 0.16);
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      box-shadow:
+        0 12px 28px rgba(11, 56, 39, 0.12),
+        0 3px 8px rgba(11, 56, 39, 0.07);
+    }
+
+    .card h2 {
+      color: #0b3c29;
+    }
+
+    .feature-item,
+    .spec-item,
+    .subcard,
+    .contact-item,
+    .shot-card,
+    .price-card {
+      background: var(--surface-inner);
+      border: 1px solid var(--border);
+      box-shadow:
+        0 4px 12px rgba(11, 56, 39, 0.08),
+        0 1px 3px rgba(11, 56, 39, 0.05),
+        inset 0 1px 0 #ffffff;
+    }
+
+    .feature-item.feature-highlight,
+    .price-card.price-featured {
+      background: #fcf6e4;
+      border-color: #d6b653;
+      box-shadow:
+        0 6px 16px rgba(110, 84, 10, 0.12),
+        0 1px 3px rgba(110, 84, 10, 0.08),
+        inset 0 1px 0 #fffdf6;
+    }
+
+    .price-card.price-featured {
+      border-width: 2px;
+    }
+
+    .feature-item:hover,
+    .shot-card:hover,
+    .price-card:hover,
+    .contact-item:hover {
+      box-shadow:
+        0 8px 20px rgba(11, 56, 39, 0.12),
+        0 2px 5px rgba(11, 56, 39, 0.07),
+        inset 0 1px 0 #ffffff;
+    }
+
+    .banner-wrap {
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 6px 18px rgba(11, 56, 39, 0.14);
+    }
+
+    .bank-box {
+      background: #e3f1e9;
+      border: 1px solid var(--border-strong);
+      box-shadow:
+        0 4px 12px rgba(11, 56, 39, 0.09),
+        inset 0 1px 0 #f4faf6;
+    }
+
+    .hash-block {
+      background: var(--code-bg);
+      border: 1px solid var(--border-strong);
+      box-shadow: inset 0 2px 5px rgba(11, 56, 39, 0.07);
+    }
+
+    .notice {
+      background: #e6f2ec;
+      border: 1px solid #b5cfc0;
+      border-left: 4px solid var(--green-mid);
+      box-shadow: 0 2px 6px rgba(11, 56, 39, 0.06);
+    }
+
+    footer {
+      border-top: 1px solid var(--border-strong);
+      background: rgba(255, 255, 255, 0.55);
+    }
+    /* WORDPRO-ELEVATION-END */
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#">
+        <img class="brand-logo" src="assets/logo-wordpro.jpg" alt="Logo WordPro Office Suite">
+        <span>WordPro Office Suite</span>
+      </a>
+      <nav class="menu">
+        <a href="#keunggulan">Keunggulan</a>
+        <a href="#tampilan">Tampilan</a>
+        <a href="#harga">Harga</a>
+        <a href="#unduh">Spesifikasi</a>
+        <a href="#keamanan">Verifikasi</a>
+        <a href="#aktivasi">Aktivasi</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="container">
+      <div class="badge-row">
+        <span class="badge badge-gold">Sekali Bayar • Seumur Hidup</span>
+        <span class="badge badge-outline">Edisi Web Resmi • v1.0.1-web</span>
+        <span class="badge badge-outline">Android 64-bit (arm64-v8a)</span>
+        <span class="badge badge-outline">100% Offline & Bebas Iklan</span>
+      </div>
+      <h1>WordPro Office Suite untuk Android</h1>
+      <p>Aplikasi dokumen, spreadsheet, dan presentasi bergaya desktop untuk tablet dan ponsel Android. Sekali bayar untuk pemakaian seumur hidup, tanpa biaya langganan, dan aktivasi lisensi 100% offline berbasis kriptografi ECDSA P-256.</p>
+      <div class="cta-row">
+        <a class="btn btn-gold" href="https://github.com/wordprosupport-design/wordpro-office-web/releases/download/v1.0.1-web/WordPro-Office-Suite-1.0.1-web-arm64-v8a.apk">Unduh APK v1.0.1-web (296 MB)</a>
+        <a class="btn btn-ghost" href="#harga">Lihat Harga Lisensi</a>
+        <a class="btn btn-ghost" href="https://github.com/wordprosupport-design/wordpro-office-web/releases/download/v1.0.1-web/WordPro-Office-Suite-1.0.1-web-arm64-v8a.apk.sha256">File .sha256</a>
+        <!-- TODO Google Play: jika link produksi sudah terbit, ganti span berikut dengan <a class="btn btn-ghost" href="URL_PLAY_STORE">Tersedia di Google Play</a> -->
+        <span class="btn btn-disabled" aria-disabled="true">Segera Hadir di Google Play (Pengujian Tertutup)</span>
+      </div>
+      <div class="hero-meta">
+        Nama file: WordPro-Office-Suite-1.0.1-web-arm64-v8a.apk • Ukuran: 295,95 MB (310.329.284 byte) • Rilis: 27 Desember 2026
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <section id="keunggulan" class="card">
+      <h2>Keunggulan WordPro Office Suite</h2>
+      <p class="lead">Dirancang untuk pengguna pribadi, guru, mahasiswa, dan instansi yang membutuhkan aplikasi office andal tanpa ketergantungan internet maupun biaya bulanan.</p>
+      <div class="feature-grid">
+        <div class="feature-item feature-highlight">
+          <span class="feature-tag">Nilai Utama</span>
+          <h3>Sekali Bayar, Pakai Seumur Hidup</h3>
+          <p>Lisensi <strong>Gold (LIFETIME)</strong> berlaku permanen tanpa biaya langganan bulanan atau tahunan. Cukup sekali aktivasi untuk terus bekerja.</p>
+        </div>
+        <div class="feature-item">
+          <span class="feature-tag">Privasi</span>
+          <h3>100% Offline & Privat</h3>
+          <p>Buat, edit, dan simpan dokumen langsung di perangkat tanpa wajib internet. Validasi lisensi berjalan lokal dengan kriptografi ECDSA P-256.</p>
+        </div>
+        <div class="feature-item">
+          <span class="feature-tag">Fokus</span>
+          <h3>Bebas Iklan & Gangguan</h3>
+          <p>Ruang kerja bersih tanpa <em>pop-up</em> atau banner promosi sehingga pekerjaan laporan, tugas, dan presentasi tetap nyaman.</p>
+        </div>
+        <div class="feature-item">
+          <span class="feature-tag">Produktivitas</span>
+          <h3>Antarmuka Ribbon Bergaya Desktop</h3>
+          <p>Susunan menu lengkap yang familiar untuk mengolah dokumen <code>.docx</code>, tabel dan rumus <code>.xlsx</code>, serta slide <code>.pptx</code> di layar tablet.</p>
+        </div>
+        <div class="feature-item">
+          <span class="feature-tag">Sekolah & Kantor</span>
+          <h3>Praktis untuk Banyak Perangkat</h3>
+          <p>Tersedia mode lisensi <strong>Instansi / Sekolah (SITE)</strong> untuk mengelola banyak tablet sekaligus dalam satu file lisensi resmi sesuai kuota.</p>
+        </div>
+        <div class="feature-item">
+          <span class="feature-tag">Transparan</span>
+          <h3>APK Resmi & Terverifikasi SHA-256</h3>
+          <p>Berkas ditandatangani digital dengan skema v2/v3 dan disertai checksum SHA-256 terbuka yang dapat Anda periksa sebelum pemasangan.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="tampilan" class="card">
+      <h2>Tampilan Aplikasi di Tablet</h2>
+      <p class="lead">Tangkapan layar asli WordPro Office Suite pada tablet Android. Klik salah satu gambar tablet untuk melihat ukuran penuh.</p>
+
+      <div class="banner-wrap">
+        <img src="assets/banner-wordpro.jpg" alt="WordPro Office Suite — Dokumen, Spreadsheet & Presentasi Offline, Privat, Tanpa Iklan">
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="shot-card">
+          <button type="button" class="shot-trigger"
+            data-zoom-src="assets/screenshot-dashboard.jpg"
+            data-zoom-alt="Beranda WordPro Office Suite di tablet"
+            data-zoom-caption="Beranda utama WordPro Office Suite di tablet — lencana akun Gold dan akses cepat Word, Excel, dan PowerPoint.">
+            <img src="assets/screenshot-dashboard.jpg" alt="Beranda WordPro Office Suite di tablet" loading="lazy">
+          </button>
+          <figcaption class="shot-caption">
+            <strong>Beranda Utama Tablet</strong>
+            <span>Akses cepat dokumen Word, Excel, PowerPoint, serta status lisensi Gold.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot-card">
+          <button type="button" class="shot-trigger"
+            data-zoom-src="assets/screenshot-word.jpg"
+            data-zoom-alt="Editor Dokumen Word (.docx) di tablet"
+            data-zoom-caption="Editor dokumen (.docx) dengan toolbar ribbon bergaya desktop, pengaturan paragraf, gaya, tabel, dan tata letak cetak.">
+            <img src="assets/screenshot-word.jpg" alt="Editor Dokumen Word (.docx) di tablet" loading="lazy">
+          </button>
+          <figcaption class="shot-caption">
+            <strong>Dokumen Word (.docx)</strong>
+            <span>Menu ribbon lengkap dengan penggaris halaman, tabel, dan gaya teks rapi.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot-card">
+          <button type="button" class="shot-trigger"
+            data-zoom-src="assets/screenshot-excel.jpg"
+            data-zoom-alt="Editor Spreadsheet Excel (.xlsx) di tablet"
+            data-zoom-caption="Spreadsheet (.xlsx) lengkap dengan bilah rumus, pemformatan angka Rupiah/persen, serta pengelolaan tabel laporan keuangan.">
+            <img src="assets/screenshot-excel.jpg" alt="Editor Spreadsheet Excel (.xlsx) di tablet" loading="lazy">
+          </button>
+          <figcaption class="shot-caption">
+            <strong>Spreadsheet Excel (.xlsx)</strong>
+            <span>Bilah rumus, format sel, gabung sel, dan pengolahan tabel laporan akurat.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot-card">
+          <button type="button" class="shot-trigger"
+            data-zoom-src="assets/screenshot-powerpoint.jpg"
+            data-zoom-alt="Editor Presentasi PowerPoint (.pptx) di tablet"
+            data-zoom-caption="Presentasi (.pptx) dengan panel navigasi slide di kiri serta menu tata letak, bentuk, transisi, dan slide show.">
+            <img src="assets/screenshot-powerpoint.jpg" alt="Editor Presentasi PowerPoint (.pptx) di tablet" loading="lazy">
+          </button>
+          <figcaption class="shot-caption">
+            <strong>Presentasi PowerPoint (.pptx)</strong>
+            <span>Panel navigasi slide, menu desain, animasi, dan siap ditampilkan langsung.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="harga" class="card">
+      <h2>Harga Lisensi & Pembayaran Resmi</h2>
+      <p class="lead">Cukup sekali bayar untuk pemakaian seumur hidup (paket <strong>Gold / LIFETIME</strong>). Pilih paket sesuai kebutuhan perangkat Anda.</p>
+
+      <div class="pricing-grid">
+        <div class="price-card price-featured">
+          <div>
+            <span class="price-badge">Perorangan • Mode DEVICE</span>
+            <h3>Lisensi Perangkat Satuan</h3>
+            <div>
+              <span class="price-old">Rp 250.000</span>
+              <span class="price-save">Hemat 20%</span>
+            </div>
+            <div class="price-amount">Rp 199.000</div>
+            <div class="price-unit">Sekali bayar untuk 1 perangkat • Berlaku seumur hidup</div>
+            <ul class="price-list">
+              <li>Aktif permanen tanpa langganan bulanan/tahunan</li>
+              <li>Terikat ke 1 kode perangkat unik (12 karakter)</li>
+              <li>Bebas iklan & jalan 100% offline</li>
+              <li>Menerima file lisensi <code>.wplic</code> dan kode <code>WP1.</code></li>
+            </ul>
+          </div>
+          <a class="btn btn-wa btn-block" href="https://wa.me/628875001937?text=Halo%20WordPro%20Office%20Suite%2C%20saya%20ingin%20memesan%20Lisensi%20Perangkat%20Satuan%20(DEVICE)%20seharga%20Rp%20199.000.%0AKode%20Perangkat%20(12%20karakter)%3A%20">Pesan Paket Satuan via WhatsApp</a>
+        </div>
+
+        <div class="price-card">
+          <div>
+            <span class="price-badge">Sekolah & Instansi • Mode SITE</span>
+            <h3>Lisensi Instansi / Sekolah</h3>
+            <div>
+              <span class="price-save">Hemat 25% dari harga satuan</span>
+            </div>
+            <div class="price-amount">Rp 149.000</div>
+            <div class="price-unit">Per perangkat (min. 5 perangkat) • Lebih hemat Rp 50.000/perangkat • Seumur hidup</div>
+            <ul class="price-list">
+              <li>Satu file lisensi resmi sesuai kuota perangkat (<em>seats</em>)</li>
+              <li>Hemat 25% dibanding harga satuan Rp 199.000</li>
+              <li>Cocok untuk madrasah, sekolah, kantor, dan tim</li>
+              <li>Aktivasi offline tanpa perlu akun cloud per perangkat</li>
+            </ul>
+          </div>
+          <a class="btn btn-primary btn-block" href="https://wa.me/628875001937?text=Halo%20WordPro%20Office%20Suite%2C%20saya%20ingin%20memesan%20Lisensi%20Instansi%20%2F%20Sekolah%20(SITE)%20seharga%20Rp%20149.000%20per%20perangkat%20(min.%205%20perangkat).%0ANama%20Instansi%3A%20%0AJumlah%20Perangkat%3A%20">Pesan Paket Instansi via WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="bank-box">
+        <div>
+          <div class="bank-label">Rekening Transfer Resmi (Bank BNI)</div>
+          <div class="bank-number" id="bank-rek">1394762473</div>
+          <div class="bank-holder">a.n. Wawan Suryadi</div>
+        </div>
+        <button type="button" class="copy-btn" data-copy-target="bank-rek">Salin No. Rekening</button>
+      </div>
+
+      <h3 style="margin: 0 0 8px; font-size: 1.05rem; color: var(--green-dark);">Alur Pembelian & Penerimaan Lisensi</h3>
+      <ol class="steps">
+        <li>Unduh dan pasang APK WordPro Office Suite. Untuk <strong>Paket Satuan</strong>, catat 12 karakter kode perangkat di menu lisensi aplikasi.</li>
+        <li>Lakukan transfer sesuai paket ke rekening <strong>BNI 1394762473 a.n. Wawan Suryadi</strong>.</li>
+        <li>Kirim bukti transfer beserta kode perangkat (atau nama instansi & jumlah perangkat) ke WhatsApp <strong>08875001937</strong> atau email <strong>wordpro.support@gmail.com</strong>.</li>
+        <li>Anda akan menerima file resmi <strong>.wplic</strong> dan/atau kode <strong>WP1.</strong> untuk langsung diaktifkan secara offline di aplikasi.</li>
+      </ol>
+    </section>
+
+    <section id="unduh" class="card">
+      <h2>Spesifikasi Paket Rilis</h2>
+      <p class="lead">Pastikan Anda mengunduh APK hanya dari halaman resmi GitHub Releases ini untuk menjamin keaslian berkas.</p>
+      <div class="spec-grid">
+        <div class="spec-item">
+          <div class="spec-label">ID Paket</div>
+          <div class="spec-val">com.wordpro.office.web</div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-label">Versi / Build</div>
+          <div class="spec-val">1.0.1-web (versionCode 2)</div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-label">Arsitektur</div>
+          <div class="spec-val">arm64-v8a (64-bit)</div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-label">Ukuran Berkas</div>
+          <div class="spec-val">295,95 MB (310.329.284 byte)</div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-label">Skema Tanda Tangan</div>
+          <div class="spec-val">APK Signature Scheme v2 dan v3 (RSA 2048-bit)</div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-label">Penerbit Sertifikat</div>
+          <div class="spec-val">CN=wawan suryadi, OU=obbu, O=obbucorp, Indonesia</div>
+        </div>
+      </div>
+      <div class="notice">
+        <strong>Catatan edisi:</strong> Edisi Web menggunakan ID paket <code>com.wordpro.office.web</code> sehingga terpisah dari edisi Google Play (<code>com.wordpro.office</code>) yang saat ini masih dalam tahap pengujian tertutup, dan mendukung aktivasi lisensi offline melalui file <code>.wplic</code> atau kode berawalan <code>WP1.</code>
+      </div>
+    </section>
+
+    <section id="keamanan" class="card">
+      <h2>Verifikasi Keamanan dan SHA-256</h2>
+      <p class="lead">Cocokkan nilai checksum SHA-256 setelah mengunduh untuk memastikan file tidak rusak atau dimodifikasi pihak lain.</p>
+
+      <div class="hash-block">
+        <div class="hash-head">
+          <span class="hash-title">SHA-256 File APK (WordPro-Office-Suite-1.0.1-web-arm64-v8a.apk)</span>
+          <button type="button" class="copy-btn" data-copy-target="apk-sha">Salin SHA-256</button>
+        </div>
+        <pre class="code code-hash" id="apk-sha">3b601a22401fcdb43a6f82b07a491dc471a66c04aef8275b182ef36a0ee71e2f</pre>
+      </div>
+
+      <div class="hash-block">
+        <div class="hash-head">
+          <span class="hash-title">SHA-256 Sertifikat Penandatangan Resmi</span>
+          <button type="button" class="copy-btn" data-copy-target="cert-sha">Salin Digest</button>
+        </div>
+        <pre class="code code-hash" id="cert-sha">bb22b35482a11e91647269cb390589b486dbdef057e035c8e700782cf8f32c5b</pre>
+      </div>
+
+      <div class="two-col">
+        <div class="hash-block" style="margin-bottom: 0;">
+          <div class="hash-head">
+            <span class="hash-title">Cek di Windows (PowerShell)</span>
+            <button type="button" class="copy-btn" data-copy-target="cmd-win">Salin Perintah</button>
+          </div>
+          <pre class="code code-cmd" id="cmd-win">Get-FileHash .\WordPro-Office-Suite-1.0.1-web-arm64-v8a.apk -Algorithm SHA256</pre>
+        </div>
+
+        <div class="hash-block" style="margin-bottom: 0;">
+          <div class="hash-head">
+            <span class="hash-title">Cek di Linux / macOS / WSL</span>
+            <button type="button" class="copy-btn" data-copy-target="cmd-unix">Salin Perintah</button>
+          </div>
+          <pre class="code code-cmd" id="cmd-unix">sha256sum WordPro-Office-Suite-1.0.1-web-arm64-v8a.apk</pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="pasang" class="card">
+      <h2>Cara Memasang APK di Android</h2>
+      <p class="lead">Ikuti langkah berikut pada ponsel atau tablet Android berarsitektur 64-bit (arm64-v8a).</p>
+      <ol class="steps">
+        <li>Tekan tombol <strong>Unduh APK v1.0.1-web</strong> di atas hingga selesai (296 MB).</li>
+        <li>Opsional namun disarankan: periksa checksum SHA-256 file hasil unduhan dan pastikan sama persis dengan nilai pada bagian Verifikasi Keamanan.</li>
+        <li>Buka file APK dari pengelola file atau daftar unduhan browser. Jika diminta, izinkan opsi pemasangan aplikasi dari sumber browser atau pengelola file tersebut.</li>
+        <li>Selesaikan pemasangan lalu buka <strong>WordPro Office Suite</strong>.</li>
+      </ol>
+    </section>
+
+    <section id="aktivasi" class="card">
+      <h2>Aktivasi Lisensi Offline (WP1. / .wplic)</h2>
+      <p class="lead">Seluruh proses validasi lisensi berjalan lokal di perangkat menggunakan tanda tangan kriptografi ECDSA P-256 tanpa perlu koneksi internet.</p>
+
+      <div class="two-col">
+        <div class="subcard">
+          <h3>Mode Perangkat Satuan (DEVICE)</h3>
+          <p>Lisensi terikat ke satu perangkat menggunakan 12 karakter kode perangkat Base32 (contoh: <code>ZEAB-U7JE-NFV6</code>) yang tampil di layar lisensi aplikasi.</p>
+        </div>
+        <div class="subcard">
+          <h3>Mode Instansi / Sekolah (SITE)</h3>
+          <p>Satu file lisensi resmi dapat digunakan pada sejumlah perangkat sesuai kuota kursi (<em>seats</em>) yang tercantum di dalam lisensi.</p>
+        </div>
+      </div>
+
+      <ol class="steps">
+        <li>Buka aplikasi <strong>WordPro Office Suite</strong>, lalu masuk ke menu <strong>Status dan Pengelolaan Lisensi Offline</strong>.</li>
+        <li>Pilih file <strong>.wplic</strong> yang Anda terima, atau salin dan tempel kode teks yang diawali <strong>WP1.</strong> ke kolom aktivasi.</li>
+        <li>Ketuk tombol <strong>Verifikasi dan Ganti Lisensi</strong>. Status paket akan langsung diperbarui apabila tanda tangan sah dan cocok dengan perangkat.</li>
+      </ol>
+
+      <div class="notice">
+        Simpan salinan cadangan file <code>.wplic</code> Anda di tempat aman untuk memudahkan aktivasi ulang jika suatu saat aplikasi dipasang kembali.
+      </div>
+    </section>
+
+    <section id="kontak" class="card">
+      <h2>Dukungan Resmi & Pemesanan</h2>
+      <p class="lead">Butuh bantuan pemasangan, konfirmasi pembayaran lisensi, atau pertanyaan teknis lainnya? Hubungi kontak resmi berikut.</p>
+
+      <div class="contact-grid">
+        <div class="contact-item">
+          <div>
+            <div class="spec-label">WhatsApp Resmi</div>
+            <div class="contact-val">08875001937</div>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-wa" style="padding: 8px 14px; font-size: 0.88rem;" href="https://wa.me/628875001937?text=Halo%20WordPro%20Office%20Suite%2C%20saya%20ingin%20bertanya%20tentang%20aplikasi%20dan%20lisensi%20offline.">Chat WhatsApp</a>
+            <button type="button" class="copy-btn" data-copy-text="08875001937">Salin Nomor</button>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div>
+            <div class="spec-label">Email Dukungan</div>
+            <div class="contact-val">wordpro.support@gmail.com</div>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-primary" style="padding: 8px 14px; font-size: 0.88rem;" href="mailto:wordpro.support@gmail.com?subject=Dukungan%20WordPro%20Office%20Suite">Kirim Email</a>
+            <button type="button" class="copy-btn" data-copy-text="wordpro.support@gmail.com">Salin Email</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="privasi" class="card">
+      <h2>Kebijakan Privasi</h2>
+      <p class="lead">Ringkasan penanganan data pada aplikasi edisi Web dan halaman distribusi ini.</p>
+      <ol class="steps">
+        <li><strong>Pemrosesan lokal:</strong> Pengolahan dokumen dan verifikasi lisensi offline dilakukan langsung di perangkat pengguna tanpa mengirim isi dokumen ke server lisensi.</li>
+        <li><strong>Halaman unduhan statis:</strong> Situs ini tidak memasang pelacak analitik atau formulir pengumpulan data pribadi. Unduhan biner dilayani langsung oleh infrastruktur GitHub Pages dan GitHub Releases.</li>
+        <li><strong>Pembaruan resmi:</strong> Daftar rilis terbaru dan berkas checksum selalu tersedia di <a href="https://github.com/wordprosupport-design/wordpro-office-web/releases">halaman GitHub Releases WordPro</a>.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 WordPro Technologies • WordPro Office Suite (Web)</div>
+      <div class="footer-links">
+        <a href="https://github.com/wordprosupport-design/wordpro-office-web">Repositori</a>
+        <a href="https://github.com/wordprosupport-design/wordpro-office-web/releases/tag/v1.0.1-web">Rilis v1.0.1-web</a>
+        <a href="mailto:wordpro.support@gmail.com">Email</a>
+        <a href="https://wa.me/628875001937">WhatsApp</a>
+        <a href="#keamanan">SHA-256</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Pratinjau gambar">
+    <div class="lightbox-inner">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Tutup pratinjau">×</button>
+      <img id="lightbox-img" src="" alt="">
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script>
+    function markCopied(btn, originalLabel) {
+      btn.textContent = "Tersalin!";
+      clearTimeout(btn._resetTimer);
+      btn._resetTimer = setTimeout(function () {
+        btn.textContent = originalLabel;
+      }, 2000);
+    }
+
+    function fallbackCopy(text) {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+      } finally {
+        document.body.removeChild(ta);
+      }
+    }
+
+    document.querySelectorAll("[data-copy-target], [data-copy-text]").forEach(function (btn) {
+      var originalLabel = btn.textContent;
+      btn.addEventListener("click", function () {
+        var text = btn.getAttribute("data-copy-text");
+        if (!text) {
+          var el = document.getElementById(btn.getAttribute("data-copy-target"));
+          if (!el) return;
+          text = el.textContent.trim();
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            markCopied(btn, originalLabel);
+          }).catch(function () {
+            fallbackCopy(text);
+            markCopied(btn, originalLabel);
+          });
+        } else {
+          fallbackCopy(text);
+          markCopied(btn, originalLabel);
+        }
+      });
+    });
+
+    (function () {
+      var lightbox = document.getElementById("lightbox");
+      var lightboxImg = document.getElementById("lightbox-img");
+      var lightboxCaption = document.getElementById("lightbox-caption");
+      var closeBtn = document.getElementById("lightbox-close");
+      if (!lightbox || !lightboxImg || !lightboxCaption || !closeBtn) return;
+
+      function openLightbox(src, alt, caption) {
+        lightboxImg.src = src;
+        lightboxImg.alt = alt || "";
+        lightboxCaption.textContent = caption || alt || "";
+        lightbox.classList.add("is-open");
+        lightbox.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove("is-open");
+        lightbox.setAttribute("aria-hidden", "true");
+        lightboxImg.src = "";
+        document.body.style.overflow = "";
+      }
+
+      document.querySelectorAll("[data-zoom-src]").forEach(function (trigger) {
+        trigger.addEventListener("click", function () {
+          openLightbox(
+            trigger.getAttribute("data-zoom-src"),
+            trigger.getAttribute("data-zoom-alt"),
+            trigger.getAttribute("data-zoom-caption")
+          );
+        });
+      });
+
+      closeBtn.addEventListener("click", closeLightbox);
+      lightbox.addEventListener("click", function (ev) {
+        if (ev.target === lightbox) closeLightbox();
+      });
+      document.addEventListener("keydown", function (ev) {
+        if (ev.key === "Escape" && lightbox.classList.contains("is-open")) {
+          closeLightbox();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
