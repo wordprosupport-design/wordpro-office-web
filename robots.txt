@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wordprosupport-design.github.io/wordpro-office-web/sitemap.xml
